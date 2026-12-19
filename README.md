@@ -1,43 +1,62 @@
-# 👋 Hi, I'm Tejasri Malloju
+# Hi, I'm Tejasri Malloju ??
 
-### AI & Machine Learning Enthusiast | B.Tech CSE (AI & ML)
+### AI/ML & Generative AI Enthusiast | B.Tech CSE (AI & ML)
 
-I'm a Computer Science student specializing in **Artificial Intelligence & Machine Learning**, interested in building practical AI solutions and software applications.
+I'm a Computer Science student interested in Artificial Intelligence, Machine Learning, Generative AI, and Data Analytics.
 
-### 🚀 What I'm Working With
+I enjoy learning new technologies and building practical projects.
 
-* **Languages:** Python, Java, C
-* **AI/ML:** Machine Learning, Deep Learning, NLP, Computer Vision
-* **Libraries:** TensorFlow, OpenCV, NumPy, Pandas, scikit-learn
-* **Tools:** Git, GitHub, Jupyter Notebook, Streamlit
-* **Currently exploring:** Generative AI, AI Agents, RAG, LangChain
+## Technical Skills
 
-### 💻 Featured Projects
+- **Programming:** Python, SQL, C, Java (Basics)
+- **AI/ML:** Machine Learning, Deep Learning, NLP, Computer Vision
+- **Generative AI:** LangChain, RAG, LLM Applications, AI Agents
+- **Libraries:** Pandas, NumPy, Scikit-learn, TensorFlow, OpenCV
+- **Tools:** Git, GitHub, Jupyter Notebook, VS Code, Streamlit
+- **Data Analytics:** Microsoft Excel, Data Cleaning, Data Visualization
 
-🔹 **[Crop Disease Detection](https://github.com/tejasrimalloju05-lab/Crop-Disease-Detection)**
-AI-based crop disease detection using MobileNetV2, TensorFlow and OpenCV.
+## Featured Projects
 
-🔹 **[AI Learning Buddy](https://github.com/tejasrimalloju05-lab/AI-Learning-Buddy)**
-An AI-powered learning assistant built with Python, Streamlit and Google Gemini.
+### AI Learning Buddy
+An AI-powered learning assistant built using Python, Streamlit, and Google Gemini.
 
-🔹 **[Automated Code Documentation Generator](https://github.com/tejasrimalloju05-lab/Automated-Code-Documentation-Generator)**
-AI-powered code documentation generation using NLP and transformer models.
+[View Project](https://github.com/tejasrimalloju05-lab/AI-Learning-Buddy)
 
-🔹 **[Object Detection](https://github.com/tejasrimalloju05-lab/Object-Detection)**
-Computer vision project exploring object detection using Python and deep learning.
+### LangChain Projects
+Hands-on projects exploring LangChain, LLMs, prompt engineering, and parallel execution.
 
-### 📚 Currently Learning
+[View Project](https://github.com/tejasrimalloju05-lab/LangChain-Projects)
 
-* Generative AI & AI Agents
-* Google ADK and Agent2Agent (A2A)
-* Retrieval-Augmented Generation (RAG)
-* Data Structures & Algorithms
-* Software Development
+### Crop Disease Detection
+An image-based crop disease detection project using MobileNetV2, TensorFlow, and OpenCV.
 
-### 🎯 Goal
+[View Project](https://github.com/tejasrimalloju05-lab/Crop-Disease-Detection)
 
-Build useful AI-powered applications that solve real-world problems.
+### Automated Code Documentation Generator
+A project focused on generating code documentation using AI techniques.
 
-### 📫 Connect With Me
+[View Project](https://github.com/tejasrimalloju05-lab/Automated-Code-Documentation-Generator)
 
-[LinkedIn](https://www.linkedin.com/) · [GitHub](https://github.com/tejasrimalloju05-lab)
+## Currently Learning
+
+- Generative AI and LLM Applications
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and Agentic AI
+- Python Programming
+- SQL and Database Management
+- Data Analytics
+
+## Career Interests
+
+- AI/ML Engineer
+- Software Engineer
+- Data Analyst
+
+## Connect With Me
+
+- GitHub: [My GitHub](https://github.com/tejasrimalloju05-lab)
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/)
+
+---
+
+*Learning, building, and improving one project at a time.*
